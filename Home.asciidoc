@@ -4,7 +4,7 @@ Readme.txt
 
 
 This script was written to help in trouble shooting communication issues, typically seen between web and db servers.
-Windows perfmon tool does not allow you to capture port status over time which makes tracking port exhaustion tricky.
+Windows perfmon tool does not allow you to easily capture port status over time which makes tracking port exhaustion tricky.
 
 I've written this script with the help of Ben Thompson from Rackspace to run in the background and to dump the number of ports in each status
 Date,Time,TIME_WAIT,ESTABLISHED,CLOSE_WAIT,
