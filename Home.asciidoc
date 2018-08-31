@@ -18,5 +18,5 @@ The V1 of the script can be run indefinitely by selecting -1 iterations.  A more
 
 Each time the script is run it outputs to a file format of:
 NETSTAT_LOG_HOSTNAME_20180831_08-41-47
-The hostname allows you to run the script on multiple machines and not lose data when combining logs.
+The hostname allows you to run the script on multiple machines and not lose data when combining log files in a single directory.
 The date and time prevent you over writing logs if you stop and start the script.
